@@ -106,12 +106,12 @@ go test ./...
 
 ## Examples
 
-- `examples/unreliable_dependency.go` shows wrapping a function and printing fields
-- `examples/high_latency.go` references `WithTraceSpanOtel`, which is not defined in this repo (appears to be a stub or planned API)
+- `examples/unreliable_dependency/` shows wrapping a function and printing fields
+- `examples/high_latency/` shows a real slow call with the wrapper and OTel telemeter
 
 Run the example:
 ```bash
-go run examples/unreliable_dependency.go
+go run ./examples/unreliable_dependency
 ```
 
 ## Repo layout
